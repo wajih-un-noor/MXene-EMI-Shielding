@@ -1,0 +1,12 @@
+gradio
+pandas
+numpy
+matplotlib
+catboost
+joblib
+scikit-learn
+openpyxl
+xgboost
+shap
+optuna
+seaborn
